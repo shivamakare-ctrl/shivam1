@@ -1,0 +1,12 @@
+#include <stdio.h>
+
+int main ()
+{
+    printf("My name is Mike.");
+    
+    printf("I scored %f.",95.5);
+    
+    printf("Which was the second score.");
+     return 0;
+     
+}
